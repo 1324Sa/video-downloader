@@ -87,7 +87,7 @@ class MainActivity : AppCompatActivity() {
         handleShare(intent)
     }
 
-    /** Called when you tap Share → Saleh Downloader in YouTube, TikTok, Instagram, etc. */
+    /** Called when you tap Share → Lola Downloader in YouTube, TikTok, Instagram, etc. */
     private fun handleShare(intent: Intent?) {
         if (intent?.action != Intent.ACTION_SEND) return
         val text = intent.getStringExtra(Intent.EXTRA_TEXT)

@@ -1,9 +1,9 @@
 <resources>
-    <string name="app_name">Saleh Downloader</string>
-    <string name="share_label">Download with Saleh Downloader</string>
+    <string name="app_name">Lola Downloader</string>
+    <string name="share_label">Download with Lola Downloader</string>
     <string name="channel_name">Downloads</string>
     <string name="headline">Download any video</string>
-    <string name="subhead">Paste a link, or tap Share → Saleh Downloader in YouTube, TikTok, Instagram and other apps.</string>
+    <string name="subhead">Paste a link, or tap Share → Lola Downloader in YouTube, TikTok, Instagram and other apps.</string>
     <string name="hint_link">Video link</string>
     <string name="paste">Paste</string>
     <string name="find">Find video</string>
@@ -15,10 +15,10 @@
     <string name="share">Share</string>
     <string name="starting">Starting…</string>
     <string name="processing">Finishing up (merging / converting)…</string>
-    <string name="saved">✓ Saved to your phone:\n%1$s\n\nVideos → Movies/Saleh Downloader (shows in Gallery)\nAudio → Music/Saleh Downloader</string>
+    <string name="saved">✓ Saved to your phone:\n%1$s\n\nVideos → Movies/Lola Downloader (shows in Gallery)\nAudio → Music/Lola Downloader</string>
     <string name="tip">Works with YouTube, TikTok, Instagram, X/Twitter, Facebook, Snapchat, Reddit, Vimeo and 1,000+ sites. You can leave the app while it downloads; progress shows in your notifications.</string>
     <string name="menu_update">Update download engine</string>
     <string name="menu_guide">Guide</string>
     <string name="guide_title">How to use</string>
-    <string name="guide_body">1. In YouTube, TikTok, Instagram or any app, tap Share on the video.\n2. Choose \"Saleh Downloader\" (or copy the link and tap Paste here).\n3. Pick the quality: Best, 1080p, 720p… or Audio (MP3 / M4A).\n4. Tap Download. The file is saved to your phone:\n   • Videos → Movies/Saleh Downloader (shows in Gallery)\n   • Audio → Music/Saleh Downloader\n\nIf YouTube or another site stops working, tap ⋮ → Update download engine. It also updates itself automatically once a day.\n\nCan\'t download: copy-protected (DRM) services such as Netflix, Shahid VIP, Disney+ and Spotify, or private videos you can\'t see.\n\nOne video per link. Please only download content you have the right to save.</string>
+    <string name="guide_body">1. In YouTube, TikTok, Instagram or any app, tap Share on the video.\n2. Choose \"Lola Downloader\" (or copy the link and tap Paste here).\n3. Pick the quality: Best, 1080p, 720p… or Audio (MP3 / M4A).\n4. Tap Download. The file is saved to your phone:\n   • Videos → Movies/Lola Downloader (shows in Gallery)\n   • Audio → Music/Lola Downloader\n\nIf YouTube or another site stops working, tap ⋮ → Update download engine. It also updates itself automatically once a day.\n\nCan\'t download: copy-protected (DRM) services such as Netflix, Shahid VIP, Disney+ and Spotify, or private videos you can\'t see.\n\nOne video per link. Please only download content you have the right to save.</string>
 </resources>

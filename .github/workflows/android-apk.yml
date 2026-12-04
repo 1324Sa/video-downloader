@@ -35,7 +35,7 @@ jobs:
             echo "::warning::No KEYSTORE_BASE64 secret set - using a one-time key for this build."
             PW="$(openssl rand -hex 16)"
             keytool -genkeypair -keystore "$KS" -alias app -keyalg RSA -keysize 2048 -validity 36500 \
-              -storepass "$PW" -keypass "$PW" -dname "CN=Saleh Downloader"
+              -storepass "$PW" -keypass "$PW" -dname "CN=Lola Downloader"
           fi
           echo "::add-mask::$PW"
           {
@@ -50,20 +50,20 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleRelease --stacktrace
-          cp app/build/outputs/apk/release/app-release.apk ../SalehDownloader.apk
+          cp app/build/outputs/apk/release/app-release.apk ../LolaDownloader.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: SalehDownloader-apk
-          path: SalehDownloader.apk
+          name: LolaDownloader-apk
+          path: LolaDownloader.apk
 
       - name: Publish release (download link for your phone)
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: Saleh Downloader 1.0.${{ github.run_number }}
+          name: Lola Downloader 1.0.${{ github.run_number }}
           body: |
-            Tap **SalehDownloader.apk** below to download it, then open it to install.
-            Direct link to the latest version: https://github.com/${{ github.repository }}/releases/latest/download/SalehDownloader.apk
-          files: SalehDownloader.apk
+            Tap **LolaDownloader.apk** below to download it, then open it to install.
+            Direct link to the latest version: https://github.com/${{ github.repository }}/releases/latest/download/LolaDownloader.apk
+          files: LolaDownloader.apk
           make_latest: true

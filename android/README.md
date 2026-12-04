@@ -1,19 +1,19 @@
-# Saleh Downloader (Android)
+# Lola Downloader (Android)
 
 A personal Android app that downloads videos from YouTube, TikTok, Instagram, X/Twitter, Facebook, Snapchat, Reddit, Vimeo and 1,000+ other sites **directly on the phone**, with no computer or server involved.
 
 ## Install on your phone
 Open this link on your Android phone:
 
-**https://github.com/1324Sa/video-downloader/releases/latest/download/SalehDownloader.apk**
+**https://github.com/1324Sa/video-downloader/releases/latest/download/LolaDownloader.apk**
 
 Then open the downloaded file and tap **Install**. The first time, Android asks you to allow installs from your browser or Files app. Allow it.
 
 ## Use it
-- In YouTube, TikTok, Instagram or another app, tap **Share**, then choose **Saleh Downloader**.
+- In YouTube, TikTok, Instagram or another app, tap **Share**, then choose **Lola Downloader**.
 - Or copy a link, open the app, and tap **Paste**.
 - Pick **Best / 1080p / 720p / …** or **Audio (MP3 / M4A)**, then tap **Download**.
-- Videos are saved to **Movies/Saleh Downloader** (they show in your Gallery). Audio is saved to **Music/Saleh Downloader**.
+- Videos are saved to **Movies/Lola Downloader** (they show in your Gallery). Audio is saved to **Music/Lola Downloader**.
 
 The download engine (yt-dlp) updates itself once a day. If a site stops working, tap **⋮ → Update download engine**.
 

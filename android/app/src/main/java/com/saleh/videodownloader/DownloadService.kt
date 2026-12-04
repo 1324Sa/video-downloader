@@ -126,7 +126,7 @@ class DownloadService : Service() {
         }
     }
 
-    /** Copies the finished file into Movies/ or Music/ "Saleh Downloader" so it shows in the gallery. */
+    /** Copies the finished file into Movies/ or Music/ "Lola Downloader" so it shows in the gallery. */
     private fun saveToGallery(file: File, audio: Boolean): Pair<Uri, String> {
         val ext = file.extension.lowercase()
         val mime = when (ext) {
@@ -150,7 +150,7 @@ class DownloadService : Service() {
             isAudio -> Environment.DIRECTORY_MUSIC
             isVideo -> Environment.DIRECTORY_MOVIES
             else -> Environment.DIRECTORY_DOWNLOADS
-        } + "/Saleh Downloader"
+        } + "/Lola Downloader"
 
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)

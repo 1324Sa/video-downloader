@@ -1,0 +1,5 @@
+<resources>
+    <color name="brand">#4F6BFF</color>
+    <color name="error_text">#B3261E</color>
+    <color name="ok_text">#146C2E</color>
+</resources>
